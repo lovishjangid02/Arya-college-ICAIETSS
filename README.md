@@ -2,7 +2,7 @@
 
 Official website for the **1st International Conference on Artificial Intelligence, Emerging Technology and Smart Systems (ICAIETSS-2027)** organized by **Arya College of Engineering**, Jaipur, Rajasthan, India.
 
-📅 **Dates:** 20–21 January 2027  
+📅 **Dates:** 22-23 January 2027  
 📍 **Venue:** Arya College of Engineering, SP-40, RIICO Industrial Area, Kukas, Jaipur, Rajasthan 302028  
 🏆 **Indexing:** Technically sponsored & proceedings submitted to Scopus, Web of Science, and Springer CCIS.
 
