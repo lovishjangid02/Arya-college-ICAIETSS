@@ -1886,6 +1886,7 @@ section::after {
   display: flex;
   align-items: center;
   justify-content: space-between;
+  gap: 14px;
   transition: transform 0.2s ease, border-color 0.2s ease;
 }
 
@@ -2565,6 +2566,7 @@ section::after {
   display: grid;
   grid-template-columns: 1fr 1fr;
   gap: 24px;
+  align-items: start;
 }
 
 .comm-card {
@@ -3176,6 +3178,94 @@ textarea.form-control {
   color: var(--text-muted);
 }
 
+/* Registration QR Code Modal */
+.qr-modal-container {
+  max-width: 440px;
+  text-align: center;
+  padding: 36px 28px 30px;
+}
+
+.qr-modal-header {
+  margin-bottom: 20px;
+  padding: 0 28px;
+}
+
+.reg-qr-body {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
+}
+
+.reg-qr-frame {
+  background: #ffffff;
+  padding: 14px;
+  border-radius: 16px;
+  border: 2px solid var(--border-light);
+  box-shadow: var(--shadow-md);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  max-width: 100%;
+}
+
+.reg-qr-img {
+  display: block;
+  width: 240px;
+  max-width: 100%;
+  height: auto;
+  object-fit: contain;
+}
+
+.reg-qr-instruction {
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--text-main);
+  line-height: 1.5;
+  margin: 0;
+}
+
+.btn-qr-close {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 130px;
+  padding: 10px 26px;
+  border-radius: var(--radius-full);
+  background: var(--primary-gradient);
+  color: #171717;
+  font-size: 14px;
+  font-weight: 700;
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  box-shadow: 0 4px 14px rgba(212, 160, 23, 0.25);
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.btn-qr-close:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(212, 160, 23, 0.4);
+}
+
+@media (max-width: 480px) {
+  .qr-modal-container {
+    padding: 46px 20px 24px;
+  }
+
+  .qr-modal-header {
+    padding: 0 12px;
+  }
+
+  .qr-modal-header h3 {
+    font-size: 21px;
+  }
+
+  .reg-qr-img {
+    width: 200px;
+  }
+}
+
 /* File Upload Zone */
 .file-dropzone {
   border: 2px dashed var(--border-light);
@@ -3502,6 +3592,16 @@ textarea.form-control {
   .btn-header-cta {
     padding: 7px 12px;
     font-size: 12px;
+  }
+
+  .timeline-card {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+
+  .t-badge {
+    white-space: normal;
   }
 }
 

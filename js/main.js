@@ -427,9 +427,9 @@
   );
 
   // -------------------------------------------------------------------------
-  // 7. COUNTDOWN TIMER TO 20 JANUARY 2027 (09:00:00 IST)
+  // 7. COUNTDOWN TIMER TO 22 JANUARY 2027 (09:00:00 IST)
   // -------------------------------------------------------------------------
-  const confDate = new Date('2027-01-20T09:00:00+05:30').getTime();
+  const confDate = new Date('2027-01-22T09:00:00+05:30').getTime();
 
   function updateCountdown() {
     const now = Date.now();
@@ -448,7 +448,7 @@
       if (minutesEl) minutesEl.textContent = '00';
       if (secondsEl) secondsEl.textContent = '00';
       if (headingEl) headingEl.textContent = 'The Conference Has Officially Commenced!';
-      if (subEl) subEl.textContent = 'ICAIETSS-2027 is now in session • 20–21 January 2027';
+      if (subEl) subEl.textContent = 'ICAIETSS-2027 is now in session • 22–23 January 2027';
       return;
     }
 
@@ -500,11 +500,6 @@
   document.querySelectorAll('[data-open-modal="register"]').forEach((btn) => {
     btn.onclick = (e) => {
       e.preventDefault();
-      const cat = btn.getAttribute('data-category');
-      const select = $('regCategory');
-      if (cat && select) {
-        select.value = cat;
-      }
       openModal(registerModal);
     };
   });
@@ -517,7 +512,7 @@
   });
 
   // Close triggers
-  document.querySelectorAll('.modal-close-btn').forEach((btn) => {
+  document.querySelectorAll('.modal-close-btn, [data-close-modal]').forEach((btn) => {
     btn.onclick = function () {
       const parentModal = this.closest('.modal-overlay');
       closeModal(parentModal);
@@ -565,17 +560,6 @@
   // -------------------------------------------------------------------------
   // 11. FORM SUBMISSION HANDLERS
   // -------------------------------------------------------------------------
-  // Registration Form
-  const regForm = $('regForm');
-  if (regForm) {
-    regForm.onsubmit = (e) => {
-      e.preventDefault();
-      closeModal(registerModal);
-      showToast('Registration submitted successfully! A confirmation email will be sent shortly.');
-      regForm.reset();
-    };
-  }
-
   // Paper Submission Form
   const paperForm = $('paperForm');
   if (paperForm) {
