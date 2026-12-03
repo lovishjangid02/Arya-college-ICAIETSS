@@ -583,10 +583,16 @@
 
   // Template Download Buttons
   document.querySelectorAll('.btn-download-template').forEach((btn) => {
-    btn.onclick = (e) => {
-      e.preventDefault();
-      showToast('Downloading author manuscript template package (Word & LaTeX)...', '📥');
-    };
+    if (btn.hasAttribute('download')) {
+      btn.addEventListener('click', () => {
+        showToast('Downloading Conference-template-A4.doc...', '📥');
+      });
+    } else if (!btn.hasAttribute('data-open-modal')) {
+      btn.onclick = (e) => {
+        e.preventDefault();
+        showToast('Downloading author manuscript template package (Word & LaTeX)...', '📥');
+      };
+    }
   });
 
   // -------------------------------------------------------------------------
@@ -673,7 +679,6 @@
       '#registration .detail-box',
       '#registration .bank-details-card',
       '#registration .reg-notes-box',
-      '#publication .pub-notice-box',
       '#venue .venue-card-main',
       '#venue .jaipur-guide-box',
       '#contact .contact-form-card',
@@ -697,7 +702,6 @@
       { selector: '#dates .timeline-item', stagger: 80, scale: false },
       { selector: '#guidelines .guidelines-grid .guide-card', stagger: 90, scale: false },
       { selector: '#registration .pricing-cards-grid .pricing-card', stagger: 120, scale: true },
-      { selector: '#publication .pub-partners-grid .pub-partner-card', stagger: 80, scale: true },
       { selector: '#speakers .comm-card', stagger: 80, scale: true },
       { selector: '#venue .attractions-grid .attraction-pill', stagger: 60, scale: false },
       { selector: '#contact .contact-info-col .contact-card-item', stagger: 80, scale: false },

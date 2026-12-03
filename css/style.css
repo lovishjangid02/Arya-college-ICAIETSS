@@ -1389,8 +1389,6 @@ section::after {
 .pricing-card,
 .bank-details-card,
 .reg-notes-box,
-.pub-partner-card,
-.pub-notice-box,
 .comm-card,
 .venue-card-main,
 .jaipur-guide-box,
@@ -2424,76 +2422,6 @@ section::after {
 }
 
 /* --------------------------------------------------------------------------
-   12. PUBLICATION & INDEXING PARTNERS
-   -------------------------------------------------------------------------- */
-.pub-partners-grid {
-  display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  gap: 20px;
-  margin-bottom: 40px;
-}
-
-.pub-partner-card {
-  background: var(--bg-surface);
-  border: 1px solid var(--border-light);
-  border-radius: var(--radius-lg);
-  padding: 24px 20px;
-  text-align: center;
-  box-shadow: var(--shadow-sm);
-  transition: transform 0.2s ease;
-}
-
-.pub-partner-card:hover {
-  transform: translateY(-3px);
-  border-color: var(--border-active);
-}
-
-.pub-icon {
-  font-size: 28px;
-  margin-bottom: 8px;
-}
-
-.pub-partner-card h4 {
-  font-size: 17px;
-  font-weight: 700;
-  color: var(--text-main);
-  margin-bottom: 4px;
-}
-
-.pub-partner-card p {
-  font-size: 12.5px;
-  color: var(--text-light);
-}
-
-.pub-statement-box {
-  background: var(--bg-surface-elevated);
-  border: 1px solid var(--border-light);
-  border-radius: var(--radius-lg);
-  padding: 24px 28px;
-  display: flex;
-  align-items: center;
-  gap: 20px;
-}
-
-.pub-statement-icon {
-  width: 44px;
-  height: 44px;
-  border-radius: 50%;
-  background: rgba(16, 185, 129, 0.15);
-  color: #10b981;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  flex-shrink: 0;
-}
-
-.pub-statement-text p {
-  font-size: 14.5px;
-  color: var(--text-muted);
-  line-height: 1.6;
-}
-
-/* --------------------------------------------------------------------------
    13. KEYNOTE SPEAKERS & COMMITTEE
    -------------------------------------------------------------------------- */
 .speakers-grid {
@@ -3494,8 +3422,7 @@ textarea.form-control {
     gap: 36px;
   }
 
-  .guidelines-grid,
-  .pub-partners-grid {
+  .guidelines-grid {
     grid-template-columns: repeat(2, 1fr);
   }
 
@@ -3611,7 +3538,6 @@ textarea.form-control {
 
   .tracks-grid,
   .guidelines-grid,
-  .pub-partners-grid,
   .about-features,
   .form-row,
   .comm-tier-grid,
@@ -3801,10 +3727,6 @@ html.lenis body {
 
 .js-reveal-ready .pricing-card.is-revealed:hover {
   transform: translateY(-6px) scale(1.01);
-}
-
-.js-reveal-ready .pub-partner-card.is-revealed:hover {
-  transform: translateY(-3px) scale(1.02);
 }
 
 .js-reveal-ready .speaker-card.is-revealed:hover {
